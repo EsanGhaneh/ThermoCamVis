@@ -1,0 +1,5 @@
+# Specifies intentionally untracked files to ignore.
+RawData/
+.venv/
+__pycache__/
+*.pyc
